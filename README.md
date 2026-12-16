@@ -48,75 +48,65 @@
     - [Open PS2 Loader](https://github.com/ps2homebrew/Open-PS2-Loader/releases)
     - [OPL MMCE](https://github.com/ps2-mmce/Open-PS2-Loader)
     - [OPL MMCE (rickgaiser)](https://github.com/rickgaiser/Open-PS2-Loader)
+    - [RiptOPL](https://github.com/NathanNeurotic/RiptOPL) 🌟 NEW 🌟
 * 🎭 **Theme Variants** - Sidebar, Top Bar, Accent options
 
 ## 📸 Screenshots
 
-#### Sidebar Icons style
+#### ▶️ Main Games Section
+#### Pixel Prime
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_1.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_2.png) |
+| ![Pixel Prime List view](assets/screenshots/screenshot_3.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_4.png) |
 
-<p align="center">  
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_1.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_2.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_3.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_4.png">  
-</p>
+#### Pixel Prime Accent
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_11.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_22.png) |
 
-#### Top Bar Style
+#### Pixel Prime Top
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_9.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_10.png) |
 
-<p align="center">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_5.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_6.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_7.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_8.png">
-</p>
+#### Pixel Prime Top Accent
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_13.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_14.png) |
 
-#### Top Bar Style (No Logo)
-<p align="center">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_9.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_10.png">
-</p>
 
-#### Accent 
-<p align="center">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_11.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_12.png">  
-</p>
+#### Top Bar Styles with LOGO (⚠️DEPRECATED)
+|  |  |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_5.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_6.png) |
+| ![Pixel Prime List view](assets/screenshots/screenshot_7.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_8.png) |
 
-#### Top Accent
-<p align="center">  
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_13.png">
-  <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_14.png">
-</p>
+#### ▶️ APPS Section
+#### Pixel Prime
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_15.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_16.png) |
 
-####  🌟 NEW 🌟 - App Section
-<details>
-  <summary> Pixel Prime </summary>
-  <p align="center">
-    <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_15.png">
-    <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_16.png">
-  </p>
-</details>
-<details>
-  <summary> Pixel Prime Top </summary>
-   <p align="center">
-     <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_17.png">
-     <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_18.png">
-   </p>
-</details>
-<details>
-  <summary> Pixel Prime Accent </summary>
-   <p align="center">
-     <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_19.png">
-     <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_20.png">
-   </p>  
-</details>
-<details>
-  <summary> Pixel Prime Top Accent</summary>
-   <p align="center">
-     <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_21.png">
-     <img width="48%" src="https://github.com/PixeliGer/OPL-Theme-Pixel-Prime/blob/main/assets/screenshots/screenshot_22.png">
-   </p>
-</details>
+#### Pixel Prime Top
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_17.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_18.png) |
+
+#### Pixel Prime Accent
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_19.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_20.png) |
+
+#### Pixel Prime Top Accent
+| List | Details |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_21.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_22.png) |
+
+#### Favorites Section
+| Fav Mark | Fav List |
+| --- | --- |
+| ![Pixel Prime List view](assets/screenshots/screenshot_23.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_24.png) |
 
 ## 💾 Installation
 
