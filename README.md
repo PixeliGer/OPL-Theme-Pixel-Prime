@@ -63,7 +63,7 @@
 #### Pixel Prime Accent
 | List | Details |
 | --- | --- |
-| ![Pixel Prime List view](assets/screenshots/screenshot_11.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_22.png) |
+| ![Pixel Prime List view](assets/screenshots/screenshot_11.png) | ![Pixel Prime Details view](assets/screenshots/screenshot_12.png) |
 
 #### Pixel Prime Top
 | List | Details |
